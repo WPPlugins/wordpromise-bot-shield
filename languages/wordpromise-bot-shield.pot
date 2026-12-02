@@ -1,0 +1,1929 @@
+# Copyright (C) 2026 WordPromise
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bot Shield for WooCommerce 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wordpromise-bot-shield\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-24T14:42:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wordpromise-bot-shield\n"
+
+#. Plugin Name of the plugin
+#: wordpromise-bot-shield.php
+msgid "Bot Shield for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wordpromise-bot-shield.php
+msgid "https://www.wordpromise.com/bot-shield/"
+msgstr ""
+
+#. Description of the plugin
+#: wordpromise-bot-shield.php
+msgid "Stops bots creating fake customer accounts on WooCommerce stores, with a dashboard, activity log, weekly report, new-administrator alerts and store health checks. Never deletes customers or orders."
+msgstr ""
+
+#. Author of the plugin
+#: wordpromise-bot-shield.php
+msgid "WordPromise"
+msgstr ""
+
+#. Author URI of the plugin
+#: wordpromise-bot-shield.php
+msgid "https://wordpromise.com/"
+msgstr ""
+
+#: wordpromise-bot-shield.php:87
+msgid "Bot Shield for WooCommerce needs WooCommerce to be active. No protection is running."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:50
+#: includes/class-wprbs-admin.php:72
+msgid "Overview"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:51
+msgid "Sign-ups"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:52
+msgid "Checkout and payments"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:53
+msgid "Logins and passwords"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:54
+msgid "Reviews and emails"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:55
+#: includes/class-wprbs-admin.php:75
+#: includes/class-wprbs-admin.php:302
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:56
+#: includes/class-wprbs-admin.php:302
+#: includes/class-wprbs-admin.php:630
+#: includes/class-wprbs-admin.php:1360
+#: includes/class-wprbs-settings.php:142
+msgid "Activity log"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:57
+#: includes/class-wprbs-admin.php:76
+msgid "Quick setup"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:73
+msgid "Protections"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:74
+msgid "Activity"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:118
+#: includes/class-wprbs-admin.php:255
+msgid "Bot Shield"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:155
+msgid "Dashboard"
+msgstr ""
+
+#. translators: %s: plugin file
+#: includes/class-wprbs-admin.php:183
+#, php-format
+msgid "Bot Shield for WooCommerce includes everything \"%s\" does. You can deactivate that plugin. Keeping both active causes no harm."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:206
+msgid "Notices"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:255
+msgid "for WooCommerce"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:256
+msgid "by WordPromise"
+msgstr ""
+
+#. translators: %d: number of notices (always 1)
+#: includes/class-wprbs-admin.php:266
+#, php-format
+msgid "%d notice"
+msgstr ""
+
+#. translators: %d: number of notices
+#: includes/class-wprbs-admin.php:268
+#, php-format
+msgid "%d notices"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:273
+msgid "Bot Shield sections"
+msgstr ""
+
+#. translators: 1: protections on, 2: total protections
+#: includes/class-wprbs-admin.php:279
+#: includes/class-wprbs-admin.php:600
+#: includes/class-wprbs-admin.php:1475
+#, php-format
+msgid "%1$d of %2$d protections on"
+msgstr ""
+
+#. translators: %d: number of suggested settings
+#: includes/class-wprbs-admin.php:282
+#, php-format
+msgid "%d suggestion"
+msgid_plural "%d suggestions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:301
+msgid "Bot Shield for WooCommerce is built and looked after by"
+msgstr ""
+
+#. translators: %s: version number
+#: includes/class-wprbs-admin.php:321
+#, php-format
+msgid "Version %s is available"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:322
+msgid "Update"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:350
+msgid "Card-testing lockout"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:350
+msgid "Minimum order total for card payments"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:350
+msgid "Checkout rate limit and honeypot"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:350
+msgid "Coupon guessing lockout"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:350
+msgid "Suspicious order review, country rules, bot traffic limits"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:351
+msgid "Failed-login lockout"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:351
+msgid "Username scans blocked"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:351
+msgid "Password reset limits"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:351
+msgid "Two-step login for staff, security headers, uploads lock, XML-RPC switch"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:352
+msgid "Review spam protection"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:352
+msgid "Hourly account email cap"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:358
+msgid "Available in Bot Shield Pro"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:358
+msgid "The free plugin protects your sign-up forms. Bot Shield Pro adds these protections:"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:362
+msgid "Learn about Bot Shield Pro"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:406
+msgid "IP unblocked. Its lockouts and counters have been cleared."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:408
+msgid "Setup finished. Your settings are saved."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:410
+msgid "Billing email unblocked. Its card-testing lockout and counter have been cleared."
+msgstr ""
+
+#. translators: 1: sessions, 2: transients, 3: background tasks
+#: includes/class-wprbs-admin.php:416
+#, php-format
+msgid "Clean-up done: removed %1$s expired cart sessions, %2$s expired transients and %3$s old background tasks."
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-wprbs-admin.php:419
+#, php-format
+msgid "Test report sent to %s."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:421
+msgid "The test report could not be sent. Check that this site can send email (for example with an SMTP plugin)."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:423
+msgid "That is not a valid IP address or email address."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:443
+#: includes/class-wprbs-setup.php:273
+msgid "On"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:444
+#: includes/class-wprbs-admin.php:565
+#: includes/class-wprbs-admin.php:566
+#: includes/class-wprbs-admin.php:567
+#: includes/class-wprbs-setup.php:273
+msgid "Off"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:455
+msgid "Registration"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:456
+msgid "Checkout & cards"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:457
+msgid "Login & passwords"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:458
+#: includes/class-wprbs-setup.php:219
+msgid "Coupons"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:459
+msgid "IP blocklist"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:460
+msgid "Reviews"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:461
+msgid "Bot traffic"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:561
+msgid "Account creation on the My Account page"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:563
+msgid "Allowed. Honeypot, token, rate and email checks apply."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:563
+msgid "Off. Direct posts are blocked by the route lock."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:563
+msgid "Off, but bots can still post to the form handler. Turn on the route lock."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:565
+msgid "Account creation at checkout"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:565
+#: includes/class-wprbs-admin.php:566
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:566
+msgid "Guest checkout"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:567
+msgid "WordPress \"Anyone can register\""
+msgstr ""
+
+#: includes/class-wprbs-admin.php:567
+msgid "On. Most stores do not need this."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:568
+msgid "\"New account\" customer email"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:568
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:568
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:569
+msgid "Security plugin"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:569
+msgid "it may already limit logins; you could turn ours off."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:569
+msgid "None detected"
+msgstr ""
+
+#. translators: %s: time ago, e.g. "5 mins"
+#: includes/class-wprbs-admin.php:592
+#, php-format
+msgid "Last block %s ago"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:604
+#: includes/class-wprbs-report.php:220
+msgid "protections on"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:607
+msgid "Protection active"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:607
+msgid "Action needed"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:609
+msgid "Registration protection is off"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:616
+msgid "Sign-up protection is on"
+msgstr ""
+
+#. translators: %s: number of blocked attempts
+#: includes/class-wprbs-admin.php:622
+#, php-format
+msgid "Bot Shield stopped %s bot attempt in the last 7 days."
+msgid_plural "Bot Shield stopped %s bot attempts in the last 7 days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:624
+msgid "No bot attempts in the last 7 days. Bot Shield keeps watching."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:627
+msgid "Version check needs attention"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:630
+msgid "Manage protections"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:660
+msgid "vs previous 24 h"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:664
+msgid "Blocked in the last 24 hours"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:665
+msgid "Blocked in the last 7 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:666
+msgid "New customer accounts, 7 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:669
+msgid "Failed payments, 7 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:670
+msgid "IPs locked out right now"
+msgstr ""
+
+#. translators: %s: version number
+#: includes/class-wprbs-admin.php:698
+#, php-format
+msgid "Bot Shield %s is available"
+msgstr ""
+
+#. translators: %s: installed version
+#: includes/class-wprbs-admin.php:701
+#, php-format
+msgid "You have version %s. Updating takes a few seconds and keeps all your settings."
+msgstr ""
+
+#. translators: %s: installed version
+#: includes/class-wprbs-admin.php:703
+#, php-format
+msgid "You have version %s. Ask your site administrator to update it."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:705
+msgid "Update now"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:705
+msgid "View plugins"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:710
+msgid "How to fix"
+msgstr ""
+
+#. translators: %d: number of visitors
+#: includes/class-wprbs-admin.php:718
+#, php-format
+msgid "%d visitor is locked out right now"
+msgid_plural "%d visitors are locked out right now"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:719
+msgid "Usually bots. If one of them is a real customer, you can unblock them."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:721
+msgid "Review"
+msgstr ""
+
+#. translators: %d: number of settings
+#: includes/class-wprbs-admin.php:728
+#, php-format
+msgid "%d recommended setting is not applied yet"
+msgid_plural "%d recommended settings are not applied yet"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:729
+msgid "Quick setup suggests settings that fit this store. Nothing changes until you apply them."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:731
+msgid "Open Quick setup"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:735
+msgid "The activity log is switched off"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:735
+msgid "The numbers on this page stop updating until you switch it back on."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:735
+msgid "Switch on"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:750
+msgid "Urgent"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:751
+msgid "Check"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:752
+msgid "Lockouts"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:753
+msgid "Suggestion"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:755
+msgid "Needs your attention"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:761
+msgid "Most urgent first"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:765
+msgid "Nothing needs your attention. Bot Shield is running normally."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:801
+msgid "Blocked attempts, last 14 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:801
+msgid "Each column is one day, split by what was attacked. Point at a column for details."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:802
+msgid "in 14 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:823
+msgid "What was blocked, 30 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:832
+msgid "Nothing blocked yet. Blocked attempts will appear here."
+msgstr ""
+
+#. translators: %d: number of other kinds of blocks
+#: includes/class-wprbs-admin.php:843
+#, php-format
+msgid "Show %d more"
+msgid_plural "Show %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:866
+msgid "Most blocked IPs, last 7 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:868
+msgid "No blocked IPs."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:871
+msgid "Blocks"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:871
+msgid "Last seen"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:878
+msgid "Locked"
+msgstr ""
+
+#. translators: %s: time ago
+#. translators: %s: time
+#: includes/class-wprbs-admin.php:882
+#: includes/class-wprbs-admin.php:915
+#: includes/class-wprbs-admins.php:133
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:890
+msgid "Recent activity"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:890
+msgid "Full activity log →"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:898
+#: includes/class-wprbs-admin.php:1843
+msgid "Nothing recorded yet."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:925
+msgid "Locked out right now"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:927
+msgid "No IP or email is locked out."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:934
+msgid "card (email)"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:938
+msgid "Unblock an IP or email"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:941
+msgid "IP or email"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:942
+#: includes/class-wprbs-admin.php:1065
+msgid "Unblock"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:944
+msgid "For a real customer who was blocked. Enter their IP address or billing email to clear its lockouts and counters. To unblock an IP permanently, add it to the allowlist."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:948
+msgid "Protection status"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:948
+msgid "Manage →"
+msgstr ""
+
+#. translators: 1: protections on, 2: total protections
+#: includes/class-wprbs-admin.php:961
+#, php-format
+msgid "%1$d of %2$d on"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:983
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:985
+msgid "Blocked attempts"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:986
+msgid "New customer accounts"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:989
+msgid "Failed payments"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:990
+msgid "Invalid coupon codes"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1024
+msgid "Store checklist"
+msgstr ""
+
+#. translators: 1: checks passed, 2: checks to fix
+#: includes/class-wprbs-admin.php:1035
+#, php-format
+msgid "%1$d fine · %2$d to fix"
+msgstr ""
+
+#. translators: %d: number of checks
+#: includes/class-wprbs-admin.php:1044
+#, php-format
+msgid "Show %d check that is fine"
+msgid_plural "Show %d checks that are fine"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-admin.php:1108
+msgid "Nothing blocked in the last 14 days."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1123
+msgid "Blocked attempts per day, stacked by category"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1199
+msgid "Stop bots creating fake customer accounts. Real customers never notice these checks."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1200
+msgid "Protect your payment gateway and coupons from bots. Most of these are off until you switch them on, so checkout works exactly as before. Add your own IP address to the allowlist under Settings before you start."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1201
+msgid "Stop bots guessing passwords, scanning for usernames and flooding inboxes with password reset emails."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1202
+msgid "Keep spam out of your product reviews and protect your email sending allowance."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1203
+msgid "Technical settings. The defaults suit most stores: only change these if a check on this page tells you to."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1224
+msgid "Block sign-ups while registration is closed"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1225
+msgid "Registration route lock"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1226
+msgid "When account sign-up on the My Account page is switched off, WooCommerce still accepts sign-ups sent straight to its form. This is how bots usually get in. Accounts created at checkout are not affected."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1235
+msgid "Spot robots filling in the sign-up form"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1236
+msgid "Honeypot, token and timing checks"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1237
+msgid "Invisible checks that people never notice: a hidden trap field, a signed form token and a minimum time to fill in the form."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1244
+msgid "Refuse sign-up forms filled in faster than {reg_min_seconds} seconds."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1244
+msgid "Set to 0 to turn this check off."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1250
+msgid "Limit sign-ups from one visitor"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1251
+msgid "Registration rate limit"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1252
+msgid "Stops one visitor from creating account after account."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1257
+msgid "Allow at most {reg_rate_limit} sign-up attempts from one IP address every {reg_rate_window} minutes."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1257
+msgid "Set the first number to 0 for no limit."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1263
+msgid "Block throwaway and text-message email addresses"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1264
+msgid "Disposable and SMS-gateway emails"
+msgstr ""
+
+#. translators: %d: number of domains
+#: includes/class-wprbs-admin.php:1266
+#, php-format
+msgid "Uses a built-in list of %d throwaway inbox services and phone text gateways (such as vtext.com). Bots use those gateways to flood people's phones with \"new account\" messages."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1280
+msgid "How Bot Shield finds the visitor's IP address"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1282
+msgid "Limits and lockouts work per IP address, so this must be the real visitor's address. Check the result below against your own IP address."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1295
+msgid "Always allow and always block"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1297
+msgid "Add your office and staff IP addresses to the allowlist so you can never lock yourself out."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1309
+msgid "Weekly report by email"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1311
+msgid "Every Monday: how many attacks Bot Shield blocked in the last 7 days and on what, new customer accounts, failed payments, and anything that needs your attention."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1323
+#: includes/class-wprbs-settings.php:187
+msgid "Administrator accounts"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1325
+msgid "Attackers who get in usually create a hidden administrator first. Get an email the moment a new administrator appears, and see every administrator and when they last logged in."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1337
+msgid "Database clean-up"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1339
+msgid "Bot traffic leaves junk behind: expired cart sessions, expired temporary data and old background-task records. Large amounts slow down checkout and the admin area. Clean-up never touches customers, orders or products."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1349
+msgid "Version check emails"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1351
+msgid "Email me when WordPress, WooCommerce or PHP changes to a version Bot Shield has not been tested with. The same warning always appears in the admin area."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1362
+msgid "Records blocked attempts and new customer accounts in Bot Shield's own table. Email addresses are masked, for example j***@example.com."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1367
+msgid "Keep log entries for {log_days} days."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1463
+msgid "Protection areas"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1520
+msgid "More settings"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1533
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1570
+#: includes/class-wprbs-setup.php:239
+msgid "Recommended"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1570
+msgid "Not needed here"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1589
+msgid "Fine-tune"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1682
+msgid "Find a country"
+msgstr ""
+
+#. translators: %d: number of countries
+#: includes/class-wprbs-admin.php:1696
+msgid "1 country chosen"
+msgstr ""
+
+#. translators: %d: number of countries
+#: includes/class-wprbs-admin.php:1696
+#, php-format
+msgid "%d countries chosen"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1710
+msgid "Administrator"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1710
+msgid "Created"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1710
+msgid "Last login"
+msgstr ""
+
+#. translators: 1: number of sessions, 2: number of expired sessions
+#: includes/class-wprbs-admin.php:1725
+#, php-format
+msgid "Cart sessions: %1$s, of which %2$s expired"
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-wprbs-admin.php:1727
+#, php-format
+msgid "Expired temporary data (transients): %s"
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-wprbs-admin.php:1729
+#, php-format
+msgid "Finished background tasks older than 30 days: %s"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1730
+msgid "Clean up now"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1730
+msgid "Safe to run any time. Active carts, customers, orders and products are never touched."
+msgstr ""
+
+#. translators: 1: date, 2: email address
+#: includes/class-wprbs-admin.php:1742
+#, php-format
+msgid "Next report: %1$s, to %2$s."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1744
+msgid "Send a test report now"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1754
+msgid "What the server sees for you right now:"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1756
+msgid "Bot Shield is using:"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1761
+msgid "The Cloudflare header is trusted: this request came from a Cloudflare address."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1762
+msgid "No Cloudflare header on this request, so the connecting address is used. If the site is behind Cloudflare, check that the domain is proxied (orange cloud)."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-wprbs-admin.php:1764
+#, php-format
+msgid "The Cloudflare header was ignored because the request came from %s, which is not a Cloudflare address. If that is your host's own proxy or load balancer, add it under Trusted proxies. Otherwise someone is reaching the server without going through Cloudflare."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1765
+msgid "X-Forwarded-For is trusted: the request came through a trusted proxy."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-wprbs-admin.php:1767
+#, php-format
+msgid "X-Forwarded-For was ignored because REMOTE_ADDR (%s) is not a trusted proxy. Add your proxy's address under Trusted proxies if you need this option."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1773
+msgid "This site is behind Cloudflare, so REMOTE_ADDR is a Cloudflare server, not the visitor. Choose \"Cloudflare header\" below, otherwise all visitors share a few IPs and limits would hit real customers."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1797
+msgid "All events"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1802
+msgid "Filter"
+msgstr ""
+
+#. translators: %d: days
+#: includes/class-wprbs-admin.php:1829
+#, php-format
+msgid "Entries older than %d days are removed automatically. Only this log is purged, never store data."
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1841
+msgid "Time (UTC)"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1841
+msgid "Event"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1841
+msgid "Details"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1850
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-wprbs-admin.php:1895
+#: includes/class-wprbs-cleanup.php:115
+#: includes/class-wprbs-compat.php:406
+#: includes/class-wprbs-report.php:64
+#: includes/class-wprbs-setup.php:286
+#: includes/class-wprbs-setup.php:315
+msgid "You are not allowed to do that."
+msgstr ""
+
+#. translators: 1: store name, 2: user name
+#: includes/class-wprbs-admins.php:73
+#, php-format
+msgid "[%1$s] Bot Shield: new administrator account \"%2$s\""
+msgstr ""
+
+#: includes/class-wprbs-admins.php:75
+msgid "A new administrator account was just created (or an existing account was made an administrator) on your store."
+msgstr ""
+
+#: includes/class-wprbs-admins.php:77
+msgid "Username:"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:78
+msgid "Email:"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:79
+msgid "Done by:"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:79
+msgid "not from a logged-in admin screen (for example a plugin, the command line or an attacker)"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:80
+msgid "From IP address:"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:81
+msgid "Time:"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:83
+msgid "If you or your team did this, there is nothing to do. If not, remove the account straight away, change all administrator passwords, and ask your developer or host to check the site."
+msgstr ""
+
+#: includes/class-wprbs-admins.php:121
+#: includes/class-wprbs-admins.php:148
+msgid "Easy-to-guess username"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:123
+msgid "New this week"
+msgstr ""
+
+#: includes/class-wprbs-admins.php:125
+msgid "Not used for 6 months"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-wprbs-admins.php:133
+msgid "Not recorded yet"
+msgstr ""
+
+#. translators: 1: software name, 2: installed version, 3: minimum version
+#: includes/class-wprbs-compat.php:127
+#, php-format
+msgid "%1$s %2$s is older than Bot Shield needs (%3$s or later). Some protections may not work. Update %1$s."
+msgstr ""
+
+#. translators: 1: software name, 2: installed version, 3: tested-up-to version
+#: includes/class-wprbs-compat.php:135
+#, php-format
+msgid "%1$s %2$s has not been tested with Bot Shield yet (tested up to %3$s). Protections are still running."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-wprbs-compat.php:248
+#, php-format
+msgid "[%s] Bot Shield: version compatibility check"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:249
+msgid "Bot Shield for WooCommerce found a version it needs you to look at:"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:250
+msgid "Details and next steps:"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:307
+msgid "Bot Shield for WooCommerce: version check"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:313
+#: includes/class-wprbs-compat.php:343
+msgid "Review compatibility"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:316
+#: includes/class-wprbs-compat.php:390
+msgid "I have tested it on this site"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:317
+msgid "Hide this notice"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:357
+msgid "Version compatibility"
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-wprbs-compat.php:359
+#, php-format
+msgid "Checked %s ago"
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-wprbs-compat.php:359
+msgid "Check now"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:360
+msgid "Software"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:360
+msgid "Installed"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:360
+msgid "Needs"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:360
+msgid "Tested up to"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:360
+msgid "Status"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:364
+msgid "Not active"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:366
+msgid "Too old"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:368
+msgid "Checked on this site"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:368
+msgid "Not yet tested"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:370
+msgid "Compatible"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:389
+msgid "What to do: on a staging copy (or at a quiet time), try a sign-up, a guest checkout, a checkout that creates an account, a coupon and a login. If they all work, confirm below; the alert then stays hidden until a version changes again."
+msgstr ""
+
+#: includes/class-wprbs-compat.php:394
+msgid "You confirmed these versions work on this site. The alert will come back if any version changes."
+msgstr ""
+
+#: includes/class-wprbs-compat.php:394
+msgid "Undo"
+msgstr ""
+
+#: includes/class-wprbs-compat.php:396
+msgid "Everything is within the versions Bot Shield has been tested with. This is checked again automatically whenever WordPress, WooCommerce or PHP is updated."
+msgstr ""
+
+#: includes/class-wprbs-health.php:79
+msgid "Settings loaded on every page"
+msgstr ""
+
+#. translators: 1: size, 2: option names
+#: includes/class-wprbs-health.php:83
+#, php-format
+msgid "%1$s is loaded on every page view, which slows the whole store. Biggest: %2$s. Ask your developer to stop these from loading on every page or to remove leftovers of deleted plugins."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-wprbs-health.php:85
+#, php-format
+msgid "%s, a healthy size."
+msgstr ""
+
+#: includes/class-wprbs-health.php:90
+msgid "Scheduled tasks"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-wprbs-health.php:94
+#, php-format
+msgid "Running late: the oldest task is %s overdue. Order emails, stock updates and clean-ups wait for these. If WP-Cron is switched off, ask your host to set up a real cron job."
+msgstr ""
+
+#: includes/class-wprbs-health.php:95
+msgid "Running on time."
+msgstr ""
+
+#: includes/class-wprbs-health.php:101
+msgid "PHP version"
+msgstr ""
+
+#. translators: %s: PHP version
+#: includes/class-wprbs-health.php:105
+#, php-format
+msgid "PHP %s no longer gets security fixes. Ask your host to move the site to PHP 8.2 or newer (test on staging first)."
+msgstr ""
+
+#. translators: %s: PHP version
+#: includes/class-wprbs-health.php:107
+#, php-format
+msgid "PHP %s is supported."
+msgstr ""
+
+#: includes/class-wprbs-health.php:113
+msgid "Object cache"
+msgstr ""
+
+#: includes/class-wprbs-health.php:115
+msgid "On (Redis, Memcached or similar)."
+msgstr ""
+
+#: includes/class-wprbs-health.php:115
+msgid "Off. With more than 300 orders a month, a persistent object cache (Redis or Memcached, offered by most hosts) makes the admin and checkout noticeably faster."
+msgstr ""
+
+#: includes/class-wprbs-health.php:115
+msgid "Off. Fine for a smaller store; worth asking your host about when the store gets busier."
+msgstr ""
+
+#: includes/class-wprbs-health.php:121
+msgid "WooCommerce order storage"
+msgstr ""
+
+#: includes/class-wprbs-health.php:123
+msgid "Using the faster order tables (HPOS)."
+msgstr ""
+
+#: includes/class-wprbs-health.php:123
+msgid "Using the older posts table. The faster order tables (WooCommerce → Settings → Advanced → Features) speed up the orders screen and checkout; switch on staging first, after a backup."
+msgstr ""
+
+#: includes/class-wprbs-health.php:129
+msgid "Administrator usernames"
+msgstr ""
+
+#. translators: %s: user names
+#: includes/class-wprbs-health.php:133
+#, php-format
+msgid "Easy to guess: %s. Bots try these first. Create a new administrator with a less obvious name, then delete this one (WordPress lets you pass its content to the new account)."
+msgstr ""
+
+#: includes/class-wprbs-health.php:134
+msgid "No easy-to-guess administrator usernames."
+msgstr ""
+
+#: includes/class-wprbs-health.php:138
+msgid "Database leftovers from bot traffic"
+msgstr ""
+
+#: includes/class-wprbs-health.php:138
+msgid "Lots of expired cart sessions, temporary data or old background tasks. They slow down checkout and the admin area. Use \"Clean up now\" under Settings → Database clean-up."
+msgstr ""
+
+#: includes/class-wprbs-log.php:39
+msgid "Registration attempt while registration is off"
+msgstr ""
+
+#: includes/class-wprbs-log.php:40
+msgid "Registration rate limit reached"
+msgstr ""
+
+#: includes/class-wprbs-log.php:41
+msgid "Registration honeypot filled in"
+msgstr ""
+
+#: includes/class-wprbs-log.php:42
+msgid "Registration without a valid form token"
+msgstr ""
+
+#: includes/class-wprbs-log.php:43
+msgid "Registration with an expired form token"
+msgstr ""
+
+#: includes/class-wprbs-log.php:44
+msgid "Registration form submitted too fast"
+msgstr ""
+
+#: includes/class-wprbs-log.php:45
+msgid "Blocked email domain"
+msgstr ""
+
+#: includes/class-wprbs-log.php:46
+msgid "Blocklisted IP"
+msgstr ""
+
+#: includes/class-wprbs-log.php:47
+msgid "Checkout rate limit reached"
+msgstr ""
+
+#: includes/class-wprbs-log.php:48
+msgid "Checkout honeypot filled in"
+msgstr ""
+
+#: includes/class-wprbs-log.php:49
+msgid "Checkout blocked (card-testing lockout)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:50
+msgid "Card-testing lockout started"
+msgstr ""
+
+#: includes/class-wprbs-log.php:51
+msgid "Coupon lockout started"
+msgstr ""
+
+#: includes/class-wprbs-log.php:52
+msgid "Coupon refused during lockout"
+msgstr ""
+
+#: includes/class-wprbs-log.php:53
+msgid "Invalid coupon code tried"
+msgstr ""
+
+#: includes/class-wprbs-log.php:54
+msgid "Login lockout started"
+msgstr ""
+
+#: includes/class-wprbs-log.php:55
+msgid "Login refused during lockout"
+msgstr ""
+
+#: includes/class-wprbs-log.php:56
+msgid "Failed payment attempt"
+msgstr ""
+
+#: includes/class-wprbs-log.php:57
+msgid "Customer account created"
+msgstr ""
+
+#: includes/class-wprbs-log.php:58
+msgid "IP unblocked by an admin"
+msgstr ""
+
+#: includes/class-wprbs-log.php:59
+msgid "Billing email unblocked by an admin"
+msgstr ""
+
+#: includes/class-wprbs-log.php:60
+msgid "Checkout blocked (card-testing lockout on this email)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:61
+msgid "Checkout blocked (card-testing lockout on this order)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:62
+msgid "Card-testing lockout started for a billing email"
+msgstr ""
+
+#: includes/class-wprbs-log.php:63
+msgid "Card-testing lockout started for an order"
+msgstr ""
+
+#: includes/class-wprbs-log.php:64
+msgid "Card payment under the minimum order total"
+msgstr ""
+
+#: includes/class-wprbs-log.php:65
+msgid "Password reset limit reached (IP)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:66
+msgid "Password reset limit reached (account)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:67
+msgid "Account email held back (hourly cap reached)"
+msgstr ""
+
+#: includes/class-wprbs-log.php:68
+msgid "Review honeypot filled in"
+msgstr ""
+
+#: includes/class-wprbs-log.php:69
+msgid "Review without a valid form token"
+msgstr ""
+
+#: includes/class-wprbs-log.php:70
+msgid "Review submitted too fast"
+msgstr ""
+
+#: includes/class-wprbs-log.php:71
+msgid "Review rate limit reached"
+msgstr ""
+
+#: includes/class-wprbs-log.php:72
+msgid "Review from a blocklisted IP"
+msgstr ""
+
+#: includes/class-wprbs-log.php:73
+msgid "Checkout from a blocked country"
+msgstr ""
+
+#: includes/class-wprbs-log.php:74
+msgid "Sign-up from a blocked country"
+msgstr ""
+
+#: includes/class-wprbs-log.php:75
+msgid "Add-to-cart flood slowed down"
+msgstr ""
+
+#: includes/class-wprbs-log.php:76
+msgid "Search flood slowed down"
+msgstr ""
+
+#: includes/class-wprbs-log.php:77
+msgid "Cart refresh flood slowed down"
+msgstr ""
+
+#: includes/class-wprbs-log.php:78
+msgid "XML-RPC request refused"
+msgstr ""
+
+#: includes/class-wprbs-log.php:79
+msgid "Wrong two-step login code"
+msgstr ""
+
+#: includes/class-wprbs-log.php:80
+msgid "Order flagged for review"
+msgstr ""
+
+#: includes/class-wprbs-log.php:81
+msgid "New administrator account"
+msgstr ""
+
+#: includes/class-wprbs-protection.php:490
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-wprbs-protection.php:547
+msgid "Registration could not be completed. Please contact us for help."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:564
+msgid "Account registration is not available. You can create an account when you check out."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:565
+msgid "Registration is closed."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:573
+msgid "Too many registration attempts. Please try again later."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:576
+msgid "Registration could not be completed. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:589
+msgid "This form has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:597
+msgid "Please use a different email address."
+msgstr ""
+
+#: includes/class-wprbs-protection.php:617
+msgid "Please use a different email address to create an account."
+msgstr ""
+
+#. translators: 1: number of attacks, 2: store name
+#: includes/class-wprbs-report.php:132
+#, php-format
+msgid "Bot Shield blocked %1$s attack on %2$s this week"
+msgid_plural "Bot Shield blocked %1$s attacks on %2$s this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: store name
+#: includes/class-wprbs-report.php:135
+#, php-format
+msgid "Bot Shield weekly report: a quiet week on %s"
+msgstr ""
+
+#: includes/class-wprbs-report.php:138
+msgid "Test"
+msgstr ""
+
+#: includes/class-wprbs-report.php:159
+msgid "Fake sign-ups"
+msgstr ""
+
+#: includes/class-wprbs-report.php:160
+msgid "Checkout and card testing"
+msgstr ""
+
+#: includes/class-wprbs-report.php:161
+msgid "Logins and password resets"
+msgstr ""
+
+#: includes/class-wprbs-report.php:162
+msgid "Coupon guessing"
+msgstr ""
+
+#: includes/class-wprbs-report.php:163
+msgid "Review spam"
+msgstr ""
+
+#: includes/class-wprbs-report.php:164
+msgid "Bot traffic slowed down (cart and search)"
+msgstr ""
+
+#: includes/class-wprbs-report.php:165
+msgid "Blocked IP addresses"
+msgstr ""
+
+#: includes/class-wprbs-report.php:171
+msgid "Same as the week before."
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-wprbs-report.php:174
+#, php-format
+msgid "%s more than the week before."
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-wprbs-report.php:177
+#, php-format
+msgid "%s fewer than the week before."
+msgstr ""
+
+#: includes/class-wprbs-report.php:187
+msgid "weekly report"
+msgstr ""
+
+#: includes/class-wprbs-report.php:193
+msgid "attack blocked on your store this week"
+msgid_plural "attacks blocked on your store this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-report.php:195
+msgid "A quiet week"
+msgstr ""
+
+#: includes/class-wprbs-report.php:196
+msgid "No attacks needed blocking. Bot Shield kept watch the whole time."
+msgstr ""
+
+#: includes/class-wprbs-report.php:211
+msgid "What was blocked"
+msgstr ""
+
+#: includes/class-wprbs-report.php:216
+msgid "new customer accounts"
+msgstr ""
+
+#: includes/class-wprbs-report.php:218
+msgid "failed payments"
+msgstr ""
+
+#. translators: 1: IP address, 2: number of attempts
+#: includes/class-wprbs-report.php:232
+#, php-format
+msgid "%1$s (%2$s attempt)"
+msgid_plural "%1$s (%2$s attempts)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wprbs-report.php:234
+msgid "Most active attackers:"
+msgstr ""
+
+#. translators: %d: number of items
+#: includes/class-wprbs-report.php:248
+#, php-format
+msgid "%d thing on your store needs attention (store checklist)."
+msgid_plural "%d things on your store need attention (store checklist)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/class-wprbs-report.php:248
+msgid "See what to fix"
+msgstr ""
+
+#: includes/class-wprbs-report.php:255
+msgid "Open the Bot Shield dashboard"
+msgstr ""
+
+#: includes/class-wprbs-report.php:256
+msgid "You get this report every Monday. To stop it or send it to another address, go to Bot Shield → Settings → Weekly report."
+msgstr ""
+
+#: includes/class-wprbs-report.php:256
+msgid "Bot Shield for WooCommerce, by WordPromise"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:35
+msgid "Account registration (My Account page and wp-login.php)"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:38
+msgid "Lock the registration route when registration is switched off"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:39
+msgid "When \"Allow customers to create an account on the My Account page\" is off, WooCommerce still accepts registration requests sent straight to its form handler. This is how the bots created accounts. This setting rejects them. Accounts created at checkout are not affected."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:45
+msgid "Honeypot field"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:46
+msgid "Adds a hidden field that people never see. Bots that fill it in are rejected."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:52
+msgid "Require a signed form token"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:53
+msgid "Rejects registrations from bots that post without loading the form. Turn this off if you use a custom registration form that does not run the standard WooCommerce or WordPress form hooks."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:61
+msgid "Minimum seconds to fill in the form"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:62
+msgid "Submissions faster than this are treated as bots. Set to 0 to turn this check off."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:70
+msgid "Maximum registration attempts per IP"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:71
+msgid "Set to 0 for no limit."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:79
+msgid "… within (minutes)"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:83
+msgid "Email addresses"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:86
+msgid "Block disposable and SMS-gateway email addresses"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:87
+msgid "Uses a built-in list of throwaway inbox services and mobile carrier email-to-text gateways such as vtext.com and tmomail.net. Bots use those gateways to flood people's phones with \"new account\" emails."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:93
+msgid "Extra blocked email domains"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:94
+msgid "One per line, for example example.com. Subdomains are blocked too."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:100
+msgid "Also check email domains when an account is created at checkout"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:101
+msgid "Off by default so that checkout is never interrupted. When on, a shopper who ticks \"Create an account\" with a blocked email domain sees an error at checkout."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:107
+msgid "Visitor IP address"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:111
+msgid "Server address (REMOTE_ADDR), the safest choice"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:112
+msgid "Cloudflare header (CF-Connecting-IP, verified)"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:113
+msgid "X-Forwarded-For (trusted proxies only)"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:115
+msgid "Read the visitor IP from"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:116
+msgid "Compare the values shown above with your own IP address. A header is only believed when the request really came through Cloudflare or one of your trusted proxies, so visitors cannot fake their IP by sending the header themselves."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:122
+msgid "Trusted proxies"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:123
+msgid "Only needed if your host puts its own load balancer or proxy in front of WordPress on a public IP address. One IP or CIDR range per line. Private addresses (10.x, 172.16–31.x, 192.168.x) are already trusted. Leave this empty unless the check above tells you otherwise."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:127
+msgid "IP lists"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:130
+msgid "Allowlist: never block these IPs"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:131
+msgid "One IP or CIDR range per line, for example 203.0.113.7 or 203.0.113.0/24. Add your office or shop IP addresses here."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:137
+msgid "Blocklist: block registration, checkout and login from these IPs"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:138
+msgid "One IP or CIDR range per line. Visitors can still browse the store."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:145
+msgid "Record blocked attempts and new customer accounts"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:146
+msgid "Stored in the plugin's own database table. Email addresses are masked, for example j***@example.com."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:154
+msgid "Keep log entries for (days)"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:158
+msgid "Weekly report"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:161
+msgid "Email me a weekly report every Monday"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:162
+msgid "What Bot Shield blocked in the last 7 days, new customer accounts and failed payments."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:168
+msgid "Send the weekly report to"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:169
+msgid "Leave this empty to use the alert email address, or else the site admin email."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:175
+msgid "Email me when WordPress, WooCommerce or PHP changes to a version Bot Shield has not been tested with"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:176
+msgid "Checked after every update (including automatic ones) and once a day. One email per change. The same warning always appears in the admin area."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:182
+msgid "Alert email address"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:183
+msgid "Leave this empty to use the site admin email."
+msgstr ""
+
+#: includes/class-wprbs-settings.php:190
+msgid "Email me when a new administrator account appears"
+msgstr ""
+
+#: includes/class-wprbs-settings.php:191
+msgid "Attackers who get in usually create a hidden administrator first. Sent at once, to the alert email address or the site admin email."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:142
+msgid "Blocks direct posts if you ever close registration."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:142
+msgid "Registration on My Account is off, but bots can still post to it."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:143
+msgid "Catches form-filling bots without bothering customers."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:144
+msgid "Stops scripts that post straight to the form."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:147
+msgid "This site is behind Cloudflare; without this every visitor looks like a Cloudflare server."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:150
+msgid "Throwaway email addresses are a favourite of sign-up bots."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:151
+msgid "A short Monday email showing what Bot Shield blocked."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:152
+msgid "An email the moment a new administrator appears, the first sign of a break-in."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:202
+msgid "Bot Shield is protecting your store with safe defaults."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:202
+msgid "Take a minute to check the settings it recommends for this store."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:202
+msgid "Open setup"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:202
+msgid "Not now"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:213
+msgid "Yes"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:214
+msgid "No"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:216
+msgid "What Bot Shield found"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:218
+msgid "Card payments"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:218
+msgid "None enabled"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:220
+msgid "Product reviews"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:221
+msgid "Registration on My Account"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:222
+msgid "Cloudflare"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:222
+msgid "Yes, verified"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:222
+msgid "Header seen, but the request did not come from a Cloudflare address (a host proxy sits in between). Leave the IP source as it is."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:223
+msgid "Security plugins"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:223
+#: includes/class-wprbs-setup.php:224
+msgid "None"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:224
+msgid "CAPTCHA plugins"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:224
+msgid "keep it; Bot Shield works alongside"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:225
+msgid "Your IP address"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:232
+msgid "Recommended settings"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:237
+msgid "Your settings already match the recommendations for this store."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:239
+msgid "Setting"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:239
+msgid "Now"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:239
+msgid "Why"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-wprbs-setup.php:256
+#, php-format
+msgid "Add my IP address (%s) to the allowlist, so I can never lock myself out. Only do this on a fixed office or home connection."
+msgstr ""
+
+#: includes/class-wprbs-setup.php:259
+msgid "Apply selected"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:259
+msgid "Finish setup"
+msgstr ""
+
+#: includes/class-wprbs-setup.php:260
+msgid "Review all settings instead"
+msgstr ""
